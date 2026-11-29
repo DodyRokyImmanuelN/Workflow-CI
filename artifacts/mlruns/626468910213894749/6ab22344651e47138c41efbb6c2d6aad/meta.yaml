@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/626468910213894749/6ab22344651e47138c41efbb6c2d6aad/artifacts
+end_time: 1795983446321
+entry_point_name: ''
+experiment_id: '626468910213894749'
+lifecycle_stage: active
+run_id: 6ab22344651e47138c41efbb6c2d6aad
+run_name: whimsical-stork-929
+run_uuid: 6ab22344651e47138c41efbb6c2d6aad
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795983442045
+status: 3
+tags: []
+user_id: runner
