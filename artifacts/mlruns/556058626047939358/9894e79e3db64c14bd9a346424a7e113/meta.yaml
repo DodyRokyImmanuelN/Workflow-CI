@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/556058626047939358/9894e79e3db64c14bd9a346424a7e113/artifacts
+end_time: 1796089151899
+entry_point_name: ''
+experiment_id: '556058626047939358'
+lifecycle_stage: active
+run_id: 9894e79e3db64c14bd9a346424a7e113
+run_name: bald-goat-94
+run_uuid: 9894e79e3db64c14bd9a346424a7e113
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796089145571
+status: 3
+tags: []
+user_id: runner
