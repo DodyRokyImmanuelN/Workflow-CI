@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/530229239325112697/d3d1dc97daa8422e80a1012f7df84f27/artifacts
+end_time: 1796309626762
+entry_point_name: ''
+experiment_id: '530229239325112697'
+lifecycle_stage: active
+run_id: d3d1dc97daa8422e80a1012f7df84f27
+run_name: placid-skunk-712
+run_uuid: d3d1dc97daa8422e80a1012f7df84f27
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796309620718
+status: 3
+tags: []
+user_id: runner
