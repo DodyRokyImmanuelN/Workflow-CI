@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/679845907162080182/1fc1f539d8ac48cc8b4886b4b97d8d8c/artifacts
+end_time: 1796416634829
+entry_point_name: ''
+experiment_id: '679845907162080182'
+lifecycle_stage: active
+run_id: 1fc1f539d8ac48cc8b4886b4b97d8d8c
+run_name: adventurous-cat-734
+run_uuid: 1fc1f539d8ac48cc8b4886b4b97d8d8c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796416629036
+status: 3
+tags: []
+user_id: runner
