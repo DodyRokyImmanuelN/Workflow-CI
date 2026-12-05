@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/468568566326458403/437a3c04a903459d8eb0a61f01cafe59/artifacts
+end_time: 1796501672089
+entry_point_name: ''
+experiment_id: '468568566326458403'
+lifecycle_stage: active
+run_id: 437a3c04a903459d8eb0a61f01cafe59
+run_name: aged-rat-596
+run_uuid: 437a3c04a903459d8eb0a61f01cafe59
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796501666480
+status: 3
+tags: []
+user_id: runner
