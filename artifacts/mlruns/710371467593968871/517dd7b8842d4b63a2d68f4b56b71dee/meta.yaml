@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/710371467593968871/517dd7b8842d4b63a2d68f4b56b71dee/artifacts
+end_time: 1796588095364
+entry_point_name: ''
+experiment_id: '710371467593968871'
+lifecycle_stage: active
+run_id: 517dd7b8842d4b63a2d68f4b56b71dee
+run_name: receptive-swan-160
+run_uuid: 517dd7b8842d4b63a2d68f4b56b71dee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796588089810
+status: 3
+tags: []
+user_id: runner
