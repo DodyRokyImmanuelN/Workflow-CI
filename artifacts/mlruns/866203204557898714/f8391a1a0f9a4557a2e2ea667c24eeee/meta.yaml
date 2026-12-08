@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/866203204557898714/f8391a1a0f9a4557a2e2ea667c24eeee/artifacts
+end_time: 1796694265924
+entry_point_name: ''
+experiment_id: '866203204557898714'
+lifecycle_stage: active
+run_id: f8391a1a0f9a4557a2e2ea667c24eeee
+run_name: unique-chimp-991
+run_uuid: f8391a1a0f9a4557a2e2ea667c24eeee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796694261061
+status: 3
+tags: []
+user_id: runner
