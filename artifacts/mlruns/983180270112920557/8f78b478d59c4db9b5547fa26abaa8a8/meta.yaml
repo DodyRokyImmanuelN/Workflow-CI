@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/983180270112920557/8f78b478d59c4db9b5547fa26abaa8a8/artifacts
+end_time: 1796772326229
+entry_point_name: ''
+experiment_id: '983180270112920557'
+lifecycle_stage: active
+run_id: 8f78b478d59c4db9b5547fa26abaa8a8
+run_name: mercurial-roo-738
+run_uuid: 8f78b478d59c4db9b5547fa26abaa8a8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796772320841
+status: 3
+tags: []
+user_id: runner
