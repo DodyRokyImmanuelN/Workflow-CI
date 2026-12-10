@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/168913357980196223/a36b4bb3ed7f414facdf788982107336/artifacts
+end_time: 1796870752505
+entry_point_name: ''
+experiment_id: '168913357980196223'
+lifecycle_stage: active
+run_id: a36b4bb3ed7f414facdf788982107336
+run_name: angry-tern-499
+run_uuid: a36b4bb3ed7f414facdf788982107336
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796870746995
+status: 3
+tags: []
+user_id: runner
