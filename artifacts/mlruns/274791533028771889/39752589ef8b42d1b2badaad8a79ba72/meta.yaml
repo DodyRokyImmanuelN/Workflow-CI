@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/274791533028771889/39752589ef8b42d1b2badaad8a79ba72/artifacts
+end_time: 1796967611239
+entry_point_name: ''
+experiment_id: '274791533028771889'
+lifecycle_stage: active
+run_id: 39752589ef8b42d1b2badaad8a79ba72
+run_name: amazing-hog-17
+run_uuid: 39752589ef8b42d1b2badaad8a79ba72
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796967604674
+status: 3
+tags: []
+user_id: runner
