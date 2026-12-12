@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/942454452234685489/7897995c8fb548df80871e20882a0743/artifacts
+end_time: 1797053993766
+entry_point_name: ''
+experiment_id: '942454452234685489'
+lifecycle_stage: active
+run_id: 7897995c8fb548df80871e20882a0743
+run_name: calm-rook-446
+run_uuid: 7897995c8fb548df80871e20882a0743
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797053987921
+status: 3
+tags: []
+user_id: runner
