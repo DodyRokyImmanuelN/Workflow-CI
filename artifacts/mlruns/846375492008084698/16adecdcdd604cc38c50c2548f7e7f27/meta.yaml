@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/846375492008084698/16adecdcdd604cc38c50c2548f7e7f27/artifacts
+end_time: 1797135121667
+entry_point_name: ''
+experiment_id: '846375492008084698'
+lifecycle_stage: active
+run_id: 16adecdcdd604cc38c50c2548f7e7f27
+run_name: sassy-skunk-133
+run_uuid: 16adecdcdd604cc38c50c2548f7e7f27
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797135116087
+status: 3
+tags: []
+user_id: runner
