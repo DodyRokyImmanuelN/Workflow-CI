@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/197233103790879581/dcf87551e6b74bddbec566871cbc6128/artifacts
+end_time: 1797219441512
+entry_point_name: ''
+experiment_id: '197233103790879581'
+lifecycle_stage: active
+run_id: dcf87551e6b74bddbec566871cbc6128
+run_name: rare-gnat-7
+run_uuid: dcf87551e6b74bddbec566871cbc6128
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797219436925
+status: 3
+tags: []
+user_id: runner
