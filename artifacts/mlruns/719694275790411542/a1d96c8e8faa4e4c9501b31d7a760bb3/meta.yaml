@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/719694275790411542/a1d96c8e8faa4e4c9501b31d7a760bb3/artifacts
+end_time: 1797328545422
+entry_point_name: ''
+experiment_id: '719694275790411542'
+lifecycle_stage: active
+run_id: a1d96c8e8faa4e4c9501b31d7a760bb3
+run_name: unruly-croc-227
+run_uuid: a1d96c8e8faa4e4c9501b31d7a760bb3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797328538404
+status: 3
+tags: []
+user_id: runner
