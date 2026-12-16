@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/143777291991234112/586654c956ff4b999f6054da9d377f0b/artifacts
+end_time: 1797400124896
+entry_point_name: ''
+experiment_id: '143777291991234112'
+lifecycle_stage: active
+run_id: 586654c956ff4b999f6054da9d377f0b
+run_name: auspicious-hare-957
+run_uuid: 586654c956ff4b999f6054da9d377f0b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797400118432
+status: 3
+tags: []
+user_id: runner
