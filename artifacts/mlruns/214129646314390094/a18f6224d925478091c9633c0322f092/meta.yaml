@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/214129646314390094/a18f6224d925478091c9633c0322f092/artifacts
+end_time: 1797529856436
+entry_point_name: ''
+experiment_id: '214129646314390094'
+lifecycle_stage: active
+run_id: a18f6224d925478091c9633c0322f092
+run_name: spiffy-doe-954
+run_uuid: a18f6224d925478091c9633c0322f092
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797529848948
+status: 3
+tags: []
+user_id: runner
