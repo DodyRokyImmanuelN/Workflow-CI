@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/204611649317503567/0c3b70f3ee8d49f99972e5acf1775be9/artifacts
+end_time: 1797615374562
+entry_point_name: ''
+experiment_id: '204611649317503567'
+lifecycle_stage: active
+run_id: 0c3b70f3ee8d49f99972e5acf1775be9
+run_name: incongruous-kit-735
+run_uuid: 0c3b70f3ee8d49f99972e5acf1775be9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797615368804
+status: 3
+tags: []
+user_id: runner
