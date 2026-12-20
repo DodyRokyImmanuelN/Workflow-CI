@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/176253823013822908/90e3b7cc8a8843cc9fa47e156a6706ec/artifacts
+end_time: 1797786389501
+entry_point_name: ''
+experiment_id: '176253823013822908'
+lifecycle_stage: active
+run_id: 90e3b7cc8a8843cc9fa47e156a6706ec
+run_name: adorable-moth-426
+run_uuid: 90e3b7cc8a8843cc9fa47e156a6706ec
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797786382544
+status: 3
+tags: []
+user_id: runner
