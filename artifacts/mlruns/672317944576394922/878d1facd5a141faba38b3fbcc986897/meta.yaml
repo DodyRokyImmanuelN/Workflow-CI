@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/672317944576394922/878d1facd5a141faba38b3fbcc986897/artifacts
+end_time: 1797966094296
+entry_point_name: ''
+experiment_id: '672317944576394922'
+lifecycle_stage: active
+run_id: 878d1facd5a141faba38b3fbcc986897
+run_name: rambunctious-gnu-64
+run_uuid: 878d1facd5a141faba38b3fbcc986897
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797966090580
+status: 3
+tags: []
+user_id: runner
