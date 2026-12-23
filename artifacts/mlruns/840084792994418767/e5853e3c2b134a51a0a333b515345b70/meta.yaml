@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/840084792994418767/e5853e3c2b134a51a0a333b515345b70/artifacts
+end_time: 1798052018275
+entry_point_name: ''
+experiment_id: '840084792994418767'
+lifecycle_stage: active
+run_id: e5853e3c2b134a51a0a333b515345b70
+run_name: peaceful-croc-326
+run_uuid: e5853e3c2b134a51a0a333b515345b70
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798052013747
+status: 3
+tags: []
+user_id: runner
