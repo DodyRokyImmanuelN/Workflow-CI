@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/424351122638918448/7d5033e43a424a8f8fba07f72daa0f57/artifacts
+end_time: 1798137288373
+entry_point_name: ''
+experiment_id: '424351122638918448'
+lifecycle_stage: active
+run_id: 7d5033e43a424a8f8fba07f72daa0f57
+run_name: amazing-toad-263
+run_uuid: 7d5033e43a424a8f8fba07f72daa0f57
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798137283129
+status: 3
+tags: []
+user_id: runner
