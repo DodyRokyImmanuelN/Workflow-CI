@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/690489471627556357/fce81332e80c4380a89994ab47b456c3/artifacts
+end_time: 1798223752538
+entry_point_name: ''
+experiment_id: '690489471627556357'
+lifecycle_stage: active
+run_id: fce81332e80c4380a89994ab47b456c3
+run_name: languid-hare-665
+run_uuid: fce81332e80c4380a89994ab47b456c3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798223746945
+status: 3
+tags: []
+user_id: runner
