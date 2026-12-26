@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/205151184528580841/a8506384dc3240b7849cf0b18cc47414/artifacts
+end_time: 1798306456008
+entry_point_name: ''
+experiment_id: '205151184528580841'
+lifecycle_stage: active
+run_id: a8506384dc3240b7849cf0b18cc47414
+run_name: gregarious-sloth-759
+run_uuid: a8506384dc3240b7849cf0b18cc47414
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798306452369
+status: 3
+tags: []
+user_id: runner
