@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/827384882677730145/8c3d08521713461dbf3b1b2dbcd5d06c/artifacts
+end_time: 1798496111023
+entry_point_name: ''
+experiment_id: '827384882677730145'
+lifecycle_stage: active
+run_id: 8c3d08521713461dbf3b1b2dbcd5d06c
+run_name: sassy-whale-836
+run_uuid: 8c3d08521713461dbf3b1b2dbcd5d06c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798496106161
+status: 3
+tags: []
+user_id: runner
