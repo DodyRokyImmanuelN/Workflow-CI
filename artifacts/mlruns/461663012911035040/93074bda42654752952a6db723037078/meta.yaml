@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/461663012911035040/93074bda42654752952a6db723037078/artifacts
+end_time: 1798573740079
+entry_point_name: ''
+experiment_id: '461663012911035040'
+lifecycle_stage: active
+run_id: 93074bda42654752952a6db723037078
+run_name: gentle-tern-583
+run_uuid: 93074bda42654752952a6db723037078
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798573735696
+status: 3
+tags: []
+user_id: runner
