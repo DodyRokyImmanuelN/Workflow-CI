@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/970372687175813269/a79b43653f104e2b948747153888e83c/artifacts
+end_time: 1798832472611
+entry_point_name: ''
+experiment_id: '970372687175813269'
+lifecycle_stage: active
+run_id: a79b43653f104e2b948747153888e83c
+run_name: trusting-gull-68
+run_uuid: a79b43653f104e2b948747153888e83c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1798832466200
+status: 3
+tags: []
+user_id: runner
